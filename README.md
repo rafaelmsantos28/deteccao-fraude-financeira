@@ -1,3 +1,12 @@
+<p align="center"> 
+<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+<img src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
+<img src="https://img.shields.io/badge/XGBoost-102030?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBOOST"/>
+<img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt=" Pandas"/>
+</p>
+
+
 
 # Detecção de Fraudes em Transações Financeiras usando Aprendizado de Máquina
 
